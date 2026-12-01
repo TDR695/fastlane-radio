@@ -1,3 +1,6 @@
+// Copyright (C) 2026 FastLane
+// Licensed under the GNU General Public License v3.0. See LICENSE.
+
 // Station logos, found the way a car's head unit finds them: in a station directory - here
 // the community-run radio-browser.info - matched by stream address first and by exact name
 // second. Each is shrunk to a 128 px PNG named for its content, kept in %APPDATA%\FastLane\Radio\logos

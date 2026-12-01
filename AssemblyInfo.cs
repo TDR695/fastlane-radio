@@ -1,3 +1,6 @@
+// Copyright (C) 2026 FastLane
+// Licensed under the GNU General Public License v3.0. See LICENSE.
+
 using System.Reflection;
 
 // Shown in the exe's Properties > Details. Antivirus machine-learning scanners

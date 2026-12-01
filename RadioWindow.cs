@@ -1,3 +1,6 @@
+// Copyright (C) 2026 FastLane
+// Licensed under the GNU General Public License v3.0. See LICENSE.
+
 // The stations window: WPF, built from the XAML below at run time so the whole program
 // still compiles with the csc that ships with Windows. Kept apart from Radio.cs because
 // WPF's System.Windows.Media and WinRT's Windows.Media both name a MediaPlayer.

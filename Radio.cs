@@ -1,3 +1,6 @@
+// Copyright (C) 2026 FastLane
+// Licensed under the GNU General Public License v3.0. See LICENSE.
+
 // FastLane Radio - plays internet radio for BeamNG.drive mods, outside the game.
 //
 // BeamNG cannot reach the internet, so a mod asks this program instead, through files in

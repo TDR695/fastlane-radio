@@ -1,3 +1,6 @@
+// Copyright (C) 2026 FastLane
+// Licensed under the GNU General Public License v3.0. See LICENSE.
+
 // The icon in the notification area while the radio runs: a click opens the stations
 // window, a right-click a short menu. WinForms, since WPF has no tray icon of its own; kept
 // apart from the window because the two toolkits name some types alike.
